@@ -10,6 +10,10 @@ import { CTA } from "@/components/sections/CTA";
 import { Footer } from "@/components/sections/Footer";
 import { site } from "@/lib/site";
 
+export const metadata = {
+  alternates: { canonical: "https://foammedic.com/" },
+};
+
 const homeFAQs = [
   {
     question: "Is a strong smell after spray foam installation always a sign something's wrong?",
