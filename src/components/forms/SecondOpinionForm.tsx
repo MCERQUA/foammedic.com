@@ -1,8 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { Send, CheckCircle, Phone } from "lucide-react";
+import { Send, CheckCircle } from "lucide-react";
 import { FadeIn } from "@/components/animations/FadeIn";
-import { site } from "@/lib/site";
 
 const concerns = [
   "Persistent Odor / Off-Gassing",
@@ -52,7 +51,7 @@ export function SecondOpinionForm() {
         body: new URLSearchParams(formData as unknown as Record<string, string>).toString(),
       });
 
-      if (!res.ok) throw new Error("Failed to send your request. Please try again or call us directly.");
+      if (!res.ok) throw new Error("Failed to send your request. Please try again in a moment.");
       setIsSubmitted(true);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Something went wrong.");
@@ -70,11 +69,7 @@ export function SecondOpinionForm() {
             <h2 className="text-3xl font-heading font-bold">Request Received</h2>
             <p className="mt-4 text-lg text-muted-foreground">
               We&apos;ll follow up within one business day with a straight read on your
-              situation. Need to talk sooner? Call{" "}
-              <a href={`tel:${site.phoneDigits}`} className="text-primary font-semibold">
-                {site.phone}
-              </a>
-              .
+              situation.
             </p>
           </FadeIn>
         </div>
@@ -245,13 +240,6 @@ export function SecondOpinionForm() {
         {isSubmitting ? "Submitting..." : (<>Get My Second Opinion <Send className="w-4 h-4" /></>)}
       </button>
 
-      <p className="text-center text-sm text-muted-foreground">
-        Prefer to talk now? Call{" "}
-        <a href={`tel:${site.phoneDigits}`} className="inline-flex items-center gap-1 text-primary font-semibold">
-          <Phone className="w-3.5 h-3.5" />
-          {site.phone}
-        </a>
-      </p>
     </form>
   );
 }

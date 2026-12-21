@@ -3,9 +3,6 @@ export const site = {
   tagline: "Think Your Spray Foam Job Went Wrong? Get a Real Diagnosis Before You Panic",
   domain: "foammedic.com",
   url: "https://www.foammedic.com",
-  phone: "844-967-5247",
-  phoneDigits: "+18449675247",
-  email: "josh@contractorschoiceagency.com",
   address: {
     street: "12220 E Riggs Rd",
     city: "Chandler",

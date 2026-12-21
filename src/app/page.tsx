@@ -50,7 +50,7 @@ const homeFAQs = [
 export default function HomePage() {
   return (
     <main>
-      <Navbar businessName={site.businessName} phone={site.phone} />
+      <Navbar businessName={site.businessName} />
 
       <Hero
         title="Think Your Spray Foam Job Went Wrong?"

@@ -51,8 +51,6 @@ const orgSchema = {
   description:
     "An honest diagnostic and second-opinion resource for homeowners who suspect a spray foam insulation problem — backed by Contractors Choice Agency.",
   url: site.url,
-  telephone: site.phoneDigits,
-  email: site.email,
   address: {
     "@type": "PostalAddress",
     streetAddress: site.address.street,
